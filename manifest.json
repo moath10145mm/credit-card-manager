@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Credit Card Manager | إدارة البطاقة الائتمانية",
+  "short_name": "Credit Card",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14243b",
+  "theme_color": "#14243b",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
