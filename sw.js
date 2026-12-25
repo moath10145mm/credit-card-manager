@@ -1,4 +1,4 @@
-const CACHE='ccm-pwa-v2.1.3-'+self.registration.scope;
+const CACHE='ccm-pwa-v2.1.4-'+self.registration.scope;
 const ROOT=new URL('./',self.registration.scope).href;
 const ASSETS=['./','./index.html','./manifest.json','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png'].map(p=>new URL(p,ROOT).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(url=>new Request(url,{cache:"reload"})))).then(()=>self.skipWaiting())));
